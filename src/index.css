@@ -1,0 +1,7 @@
+
+html {
+    background-image: url("/src/assets/Background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #121829;
+}

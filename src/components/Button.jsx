@@ -1,10 +1,11 @@
 import React from 'react';
 import '../styles/Button.css'
 
-function Button(props) {
+function Button({onclick, text}) {
+
     return (
 
-        <button className={'button'}>{props.text}</button>
+        <button onClick={onclick} className={'button'}>{text}</button>
 
     );
 }

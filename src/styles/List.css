@@ -1,0 +1,7 @@
+.list {
+    display: flex;
+
+    color: #EBEEF5;
+    gap: 24px;
+    font-family: "Poppins";
+}
